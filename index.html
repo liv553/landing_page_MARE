@@ -18,15 +18,15 @@
 <header class="site-header" id="topo">
   <div class="container flex items-center justify-between">
     <a href="#topo" class="brand" aria-label="MARÉ — início">
-      <img src="logo.png" alt="Logo MARÉ" class="brand-logo">
-      <span><strong>MARÉ</strong><small>Movimento de Acesso ao Recife e Experiências</small></span>
+      <img src="logo-horizontal-azul.png" alt="MARÉ" class="brand-logo">
+      <small>Movimento de Acesso ao Recife e Experiências</small>
     </a>
     <nav class="nav hidden lg:flex items-center" aria-label="Principal">
       <a href="#cenario" data-spy>O Cenário</a>
       <a href="#dados" data-spy>Dados</a>
       <a href="#como" data-spy>Como vai funcionar</a>
       <a href="#participar" data-spy>Participar</a>
-      <a class="btn btn-orange btn-sm" href="https://forms.gle/TJM2p8WcrpD9TRPf6"_blank" rel="noopener noreferrer">Responder pesquisa <i data-lucide="external-link"></i></a>
+      <a class="btn btn-orange btn-sm" href="https://forms.gle/TJM2p8WcrpD9TRPf6" target="_blank" rel="noopener noreferrer">Responder pesquisa <i data-lucide="external-link"></i></a>
     </nav>
     <button class="menu-toggle lg:hidden" id="menuBtn" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobileMenu"><i data-lucide="menu"></i></button>
   </div>
@@ -53,38 +53,19 @@
         </div>
       </div>
 
-      <div class="phone-wrap">
-        <div class="phone">
-          <div class="phone-top">
-            <div>
-              <small>PROTÓTIPO · RECIFE, PE</small>
-              <strong>O que fazer hoje?</strong>
-            </div>
-            <span class="badge-orange"><i data-lucide="sparkles"></i> Curadoria</span>
+      <div class="hv-wrap">
+        <div class="hero-visual">
+          <div class="hv-stage">
+            <span class="hv-ring r1"></span><span class="hv-ring r2"></span><span class="hv-ring r3"></span>
+            <img src="logo-simbolo-branco.png" alt="" class="hv-symbol">
+            <span class="hv-chip c1"><i data-lucide="landmark"></i> Cultura</span>
+            <span class="hv-chip c2"><i data-lucide="utensils"></i> Gastronomia</span>
+            <span class="hv-chip c3 hot"><i data-lucide="sun"></i> Lazer gratuito</span>
+            <span class="hv-chip c4"><i data-lucide="calendar-days"></i> Eventos</span>
           </div>
-          <div class="chips" role="tablist" aria-label="Filtrar eventos">
-            <button class="chip active" data-filter="todos" role="tab" aria-selected="true">Todos</button>
-            <button class="chip" data-filter="gratuito" role="tab" aria-selected="false">Gratuito</button>
-            <button class="chip" data-filter="cultura" role="tab" aria-selected="false">Cultura</button>
-            <button class="chip" data-filter="gastronomia" role="tab" aria-selected="false">Gastronomia</button>
-          </div>
-          <div class="phone-list" id="eventList">
-            <article class="event" data-tags="gratuito cultura">
-              <div class="event-head"><h3>Roteiro Cultural no Recife Antigo</h3><span class="tag tag-free">Gratuito</span></div>
-              <p><i data-lucide="map-pin"></i> Bairro do Recife · Paço do Frevo &amp; Rua do Bom...</p>
-              <div class="event-foot"><span><i data-lucide="calendar"></i> Hoje · 16h</span><span class="rate"><i data-lucide="star"></i> 4.9</span></div>
-            </article>
-            <article class="event" data-tags="gastronomia">
-              <div class="event-head"><h3>Polo Gastronômico na Zona Norte</h3><span class="tag tag-price">R$ 35–65</span></div>
-              <p><i data-lucide="map-pin"></i> Casa Forte · Cafés autorais e cozinha regional</p>
-              <div class="event-foot"><span><i data-lucide="calendar"></i> Hoje · 18h30</span><span class="rate"><i data-lucide="star"></i> 4.8</span></div>
-            </article>
-            <article class="event" data-tags="gratuito">
-              <div class="event-head"><h3>Lazer em família na Zona Sul</h3><span class="tag tag-free">Gratuito</span></div>
-              <p><i data-lucide="map-pin"></i> Boa Viagem · Parque Dona Lindu e pôr do sol</p>
-              <div class="event-foot"><span><i data-lucide="calendar"></i> Sáb · 15h</span><span class="rate"><i data-lucide="star"></i> 4.9</span></div>
-            </article>
-            <p class="empty" id="emptyMsg" hidden>Nenhum evento nesta categoria por enquanto.</p>
+          <div class="hv-stat">
+            <b>94,7%</b>
+            <p>aprovam a proposta<small>Pesquisa inicial com 75 pessoas no Recife</small></p>
           </div>
         </div>
       </div>
@@ -184,12 +165,10 @@
 
 <footer class="footer">
   <div class="container flex flex-wrap items-center justify-between gap-6">
-    <div class="flex items-center gap-4">
-      <span class="foot-logo"><img src="logo.png" alt="Logo MARÉ"></span>
-      <div>
-        <strong>MARÉ — Movimento de Acesso ao Recife e Experiências</strong>
-        <p>Projeto de pesquisa e inovação voltado para democratizar o acesso ao lazer e à cultura no Recife.</p>
-      </div>
+    <div class="foot-brand">
+      <img src="logo-horizontal-branco.png" alt="MARÉ" class="foot-logo">
+      <strong>Movimento de Acesso ao Recife e Experiências</strong>
+      <p>Projeto de pesquisa e inovação voltado para democratizar o acesso ao lazer e à cultura no Recife.</p>
     </div>
     <small>© 2026 MARÉ · Recife, PE</small>
   </div>

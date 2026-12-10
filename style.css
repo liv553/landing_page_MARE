@@ -19,9 +19,8 @@ i[data-lucide],svg.lucide{width:1em;height:1em;stroke-width:2.2;flex-shrink:0}
 .site-header.scrolled{box-shadow:0 6px 24px rgba(20,27,45,.07)}
 .site-header .container{height:88px}
 .brand{display:flex;align-items:center;gap:14px}
-.brand-logo{width:50px;height:50px;object-fit:contain}
-.brand strong{display:block;color:var(--blue);font-size:24px;font-weight:800;letter-spacing:-.02em;line-height:1.05}
-.brand small{display:block;font-size:14px;color:var(--muted);font-weight:400}
+.brand-logo{height:52px;width:auto}
+.brand small{display:block;max-width:11.5em;padding-left:14px;border-left:1px solid var(--line);font-size:14px;line-height:1.3;color:var(--muted);font-weight:400}
 .nav{gap:36px;font-size:17px;font-weight:500}
 .nav a[data-spy]{padding:6px 0;border-bottom:2px solid transparent;transition:color .15s,border-color .15s}
 .nav a[data-spy]:hover,.nav a[data-spy].active{color:var(--blue);border-color:var(--orange)}
@@ -50,34 +49,28 @@ i[data-lucide],svg.lucide{width:1em;height:1em;stroke-width:2.2;flex-shrink:0}
 .lead{font-size:clamp(17px,1.6vw,22px);line-height:1.65;color:var(--muted);font-weight:300;max-width:35em;margin:0}
 .mt-9{margin-top:36px}
 
-/* Phone */
-.phone-wrap{display:flex;justify-content:center}
-.phone{width:100%;max-width:450px;border:7px solid var(--blue);border-radius:44px;background:#fff;overflow:hidden;box-shadow:0 40px 80px rgba(255,166,43,.22),0 20px 50px rgba(46,90,167,.18)}
-.phone-top{background:var(--blue);color:#fff;padding:26px 24px 16px;display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
-.phone-top small{display:block;font-size:13px;font-weight:600;letter-spacing:.03em;opacity:.75;margin-bottom:6px}
-.phone-top strong{font-size:19px;font-weight:700}
-.badge-orange{display:inline-flex;align-items:center;gap:6px;background:var(--orange);color:var(--ink);font-weight:700;font-size:14px;padding:8px 14px;border-radius:999px}
-.chips{display:flex;gap:8px;padding:14px 20px;overflow-x:auto;border-bottom:1px solid var(--line);background:#F6F9FD;scrollbar-width:none}
-.chip{padding:9px 16px;border-radius:999px;background:#fff;font-size:15px;font-weight:500;white-space:nowrap;transition:background .15s,color .15s}
-.chip:hover{background:var(--sky-soft)}
-.chip.active{background:var(--blue);color:#fff;font-weight:600}
-.phone-list{padding:20px;display:flex;flex-direction:column;gap:16px;min-height:480px;background:#fff}
-.event{border:1px solid var(--line);border-radius:22px;padding:18px 18px 16px;animation:pop .3s ease}
-.event[hidden]{display:none}
-@keyframes pop{from{opacity:0;transform:scale(.97)}to{opacity:1;transform:none}}
-.event-head{display:flex;justify-content:space-between;gap:12px;align-items:flex-start}
-.event h3{margin:0;color:var(--blue);font-size:18px;line-height:1.3;font-weight:700}
-.tag{font-size:13px;font-weight:700;padding:6px 12px;border-radius:999px;white-space:nowrap}
-.tag-free{background:var(--cream)}
-.tag-price{background:var(--cream)}
-.event:nth-child(3) .tag-free{background:#DCEBFA;color:var(--blue-dark)}
-.event p{margin:10px 0 12px;font-size:15px;color:var(--muted);display:flex;gap:8px;align-items:center}
-.event p i{color:var(--blue)}
-.event-foot{display:flex;justify-content:space-between;font-size:14px;font-weight:600;color:var(--blue-dark)}
-.event-foot span{display:flex;align-items:center;gap:8px}
-.rate{color:var(--blue-dark)}
-.rate i{color:var(--orange);fill:var(--orange)}
-.empty{text-align:center;color:var(--muted);padding:40px 0}
+/* Hero visual (painel de marca) */
+.hv-wrap{display:flex;justify-content:center}
+.hero-visual{width:100%;max-width:450px;border:7px solid var(--blue);border-radius:44px;background:#fff;overflow:hidden;box-shadow:0 40px 80px rgba(255,166,43,.22),0 20px 50px rgba(46,90,167,.18)}
+.hv-stage{position:relative;height:380px;display:grid;place-items:center;overflow:hidden;background:radial-gradient(70% 60% at 50% 45%,#3C79C6 0%,var(--blue) 65%,var(--blue-dark) 100%)}
+.hv-symbol{position:relative;z-index:2;height:190px;width:auto;filter:drop-shadow(0 10px 24px rgba(20,27,45,.25))}
+.hv-ring{position:absolute;left:50%;top:50%;border:1.5px solid rgba(255,255,255,.3);border-radius:50%;transform:translate(-50%,-50%);animation:hvpulse 5s ease-in-out infinite}
+.hv-ring.r1{width:240px;height:240px}
+.hv-ring.r2{width:340px;height:340px;animation-delay:.8s}
+.hv-ring.r3{width:440px;height:440px;animation-delay:1.6s}
+@keyframes hvpulse{0%,100%{transform:translate(-50%,-50%) scale(.95);opacity:.9}50%{transform:translate(-50%,-50%) scale(1.04);opacity:.35}}
+.hv-chip{position:absolute;z-index:3;display:inline-flex;align-items:center;gap:8px;background:#fff;color:var(--blue);font-size:14px;font-weight:700;padding:9px 15px;border-radius:999px;box-shadow:0 8px 20px rgba(20,27,45,.2);animation:hvfloat 5s ease-in-out infinite}
+.hv-chip.hot{background:var(--orange);color:var(--ink)}
+.hv-chip.c1{top:7%;left:6%}
+.hv-chip.c2{top:15%;right:5%;animation-delay:.7s}
+.hv-chip.c3{bottom:15%;left:5%;animation-delay:1.4s}
+.hv-chip.c4{bottom:7%;right:6%;animation-delay:2.1s}
+@keyframes hvfloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.hv-stat{display:flex;align-items:center;gap:18px;padding:22px 24px;background:#fff}
+.hv-stat b{color:var(--blue);font-size:44px;font-weight:800;letter-spacing:-.04em;line-height:1}
+.hv-stat p{margin:0;font-size:17px;font-weight:700;line-height:1.3}
+.hv-stat small{display:block;margin-top:3px;font-size:14px;font-weight:400;color:var(--muted)}
+@media(max-width:400px){.hv-chip{font-size:12.5px;padding:7px 11px}.hv-stage{height:340px}.hv-symbol{height:160px}}
 
 /* Data */
 .data-section{background:var(--section);padding:clamp(56px,7vw,96px) 0}
@@ -146,7 +139,7 @@ h2{font-size:clamp(32px,4.2vw,52px);line-height:1.1;font-weight:800;letter-spaci
 
 /* Footer */
 .footer{background:var(--blue);color:#fff;padding:56px 0}
-.foot-logo{width:50px;height:50px;border-radius:14px;background:#fff;display:grid;place-items:center;padding:7px;flex-shrink:0}
+.foot-logo{height:52px;width:auto;margin-bottom:18px}
 .footer strong{font-size:20px;font-weight:800;letter-spacing:-.02em}
 .footer p{margin:6px 0 0;max-width:32em;color:#cfe0f6;font-size:17px;line-height:1.5;font-weight:300}
 .footer small{color:#cfe0f6;font-size:15px;font-weight:500}
@@ -211,29 +204,10 @@ h2{font-size:clamp(32px,4.2vw,52px);line-height:1.1;font-weight:800;letter-spaci
     text-align: center;
   }
 
-  /* Ajusta o mockup do celular (.phone) para não estourar a tela */
-  .phone-wrap {
+  .hv-wrap {
     width: 100%;
     display: flex;
     justify-content: center;
-  }
-
-  .phone {
-    width: 100% !important;
-    max-width: 100% !important;
-    min-width: 0 !important;
-  }
-
-  /* Permite rolar os filtros (Todos, Gratuito, Cultura...) horizontalmente se faltar espaço */
-  .chips {
-    display: flex;
-    overflow-x: auto;
-    gap: 0.5rem;
-    padding-bottom: 0.25rem;
-  }
-
-  .chips .chip {
-    flex-shrink: 0;
   }
 
   /* Ajusta a faixa de idades e o bloco final de CTA */
@@ -273,7 +247,7 @@ html {
   scroll-padding-top: 84px;
 }
 
-/* ===== 2. AJUSTE EXATO DO INÍCIO (HERO) E PROTÓTIPO NO CELULAR ===== */
+/* ===== 2. AJUSTE EXATO DO INÍCIO (HERO) E  NO CELULAR ===== */
 @media (max-width: 900px) {
   .container {
     width: 100% !important;
@@ -296,7 +270,7 @@ html {
   }
 
   .hero-grid > div,
-  .phone-wrap {
+  .hv-wrap {
     width: 100% !important;
     max-width: 100% !important;
     min-width: 0 !important;
@@ -328,55 +302,5 @@ html {
     padding-left: 1rem !important;
     padding-right: 1rem !important;
     font-size: 0.95rem !important;
-  }
-
-  /* Destrava a largura fixa do mockup do celular (.phone) */
-  .phone {
-    width: 100% !important;
-    max-width: 100% !important;
-    min-width: 0 !important;
-    margin: 0 !important;
-    box-sizing: border-box !important;
-  }
-
-  .phone-top {
-    padding: 1rem !important;
-    gap: 0.5rem !important;
-  }
-
-  .badge-orange {
-    flex-shrink: 0;
-    font-size: 0.75rem !important;
-    padding: 0.3rem 0.6rem !important;
-  }
-
-  .phone-list {
-    padding: 0.85rem !important;
-  }
-
-  .event {
-    padding: 0.85rem !important;
-  }
-
-  .event-head {
-    flex-wrap: wrap !important;
-    gap: 0.35rem !important;
-  }
-
-  .event p {
-    white-space: normal !important;
-    font-size: 0.85rem !important;
-  }
-
-  .chips {
-    display: flex !important;
-    flex-wrap: wrap !important;
-    gap: 0.4rem !important;
-    padding: 0.75rem 0.85rem 0 !important;
-  }
-
-  .chips .chip {
-    font-size: 0.8rem !important;
-    padding: 0.35rem 0.75rem !important;
   }
 }

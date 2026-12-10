@@ -31,28 +31,6 @@
     if (e.key === 'Escape' && !menu.hidden) setMenu(false);
   });
 
-  // Filtros do protótipo
-  var chips = document.querySelectorAll('.chip');
-  var events = document.querySelectorAll('.event');
-  var emptyMsg = document.getElementById('emptyMsg');
-  chips.forEach(function (chip) {
-    chip.addEventListener('click', function () {
-      var f = chip.dataset.filter;
-      chips.forEach(function (c) {
-        var on = c === chip;
-        c.classList.toggle('active', on);
-        c.setAttribute('aria-selected', String(on));
-      });
-      var visible = 0;
-      events.forEach(function (ev) {
-        var show = f === 'todos' || ev.dataset.tags.split(' ').indexOf(f) !== -1;
-        ev.hidden = !show;
-        if (show) { visible++; ev.style.animation = 'none'; ev.offsetHeight; ev.style.animation = ''; }
-      });
-      emptyMsg.hidden = visible > 0;
-    });
-  });
-
   // Destaque do item de menu da seção atual
   var links = document.querySelectorAll('.nav a[data-spy]');
   var sections = Array.prototype.map.call(links, function (a) {

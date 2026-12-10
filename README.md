@@ -6,7 +6,7 @@ A página apresenta o problema (informação espalhada, dúvida sobre a qualidad
 
 ## O que tem na página
 
-- **Hero** com um protótipo de celular interativo: os filtros Todos, Gratuito, Cultura e Gastronomia funcionam de verdade.
+- **Hero** com painel de marca: símbolo do MARÉ, as quatro categorias da plataforma (Cultura, Gastronomia, Lazer gratuito e Eventos) e o dado principal da pesquisa (94,7% aprovam a proposta).
 - **O Cenário e Dados:** números-chave, principais dificuldades ao escolher o que fazer, o que as pessoas mais querem encontrar e o perfil de idades ouvido.
 - **Como é hoje x Com a nossa plataforma:** comparação lado a lado.
 - **Como vai funcionar:** curadoria inteligente, filtros pelo seu perfil e bolso, acesso democrático.
@@ -18,14 +18,16 @@ A página apresenta o problema (informação espalhada, dúvida sobre a qualidad
 /
 ├── index.html    # estrutura da página (é o arquivo que você abre)
 ├── style.css     # cores, fontes e estilos customizados
-├── script.js     # filtros, menu mobile, animações
-├── logo.png      # logo do MARÉ (fundo transparente)
+├── script.js     # menu mobile, animações
+├── logo-horizontal-azul.png    # logo no header (fundo claro)
+├── logo-horizontal-branco.png  # logo no rodapé (fundo azul)
+├── logo-simbolo-branco.png     # símbolo usado no hero
 └── favicon.png   # ícone da aba do navegador
 ```
 
 ## Como rodar localmente
 
-Não precisa instalar nada nem fazer build. Mantenha os 5 arquivos na mesma pasta.
+Não precisa instalar nada nem fazer build. Mantenha todos os arquivos na mesma pasta.
 
 ### Opção 1: abrir direto
 
